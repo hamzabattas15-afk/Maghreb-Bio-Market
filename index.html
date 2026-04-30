@@ -3,18 +3,54 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>BioMaroc - Accueil</title>
+  <title>Maghreb Bio Market - Accueil</title>
   <link rel="stylesheet" href="style.css" />
 </head>
+
 <body>
+
+<header class="brand-header">
+  <div class="container brand-grid">
+    <div class="brand-left">
+      <div class="brand-logo">🌿 MAGHREB <span>BIO MARKET</span></div>
+      <p>Produits bio du Maroc, Algérie et Tunisie</p>
+    </div>
+
+    <div class="brand-center">
+      <p>🌱 100% Naturel</p>
+      <p>🫒 Qualité Premium</p>
+      <p>🇲🇦 🇩🇿 🇹🇳 Du Maghreb</p>
+    </div>
+
+    <div class="brand-right">
+      <h2>Devenez partenaire</h2>
+      <p>Rejoignez notre réseau</p>
+    </div>
+  </div>
+</header>
+
 <header class="topbar">
   <div class="container nav">
-    <div class="logo">BioMaroc</div>
+    <div class="logo">🌿 Maghreb Bio Market</div>
+
     <nav>
       <a href="#home">Accueil</a>
-      <a href="#products">Produits</a>
+      <a href="#about">Qui sommes-nous ?</a>
+
+      <div class="nav-dropdown">
+        <a href="#products">Nos produits ▾</a>
+        <div class="dropdown-menu">
+          <a href="#products">Huiles végétales</a>
+          <a href="#products">Miel naturel</a>
+          <a href="#products">Parfums bio</a>
+          <a href="#products">Cosmétiques naturels</a>
+          <a href="#products">Vinaigre & Cidre</a>
+        </div>
+      </div>
+
       <a href="#panier">Panier</a>
-      <a href="login.html">Admin</a>
+      <a href="#blog">Blog</a>
+      <a href="#contact">Contact</a>
     </nav>
   </div>
 </header>
@@ -23,10 +59,14 @@
   <div class="container hero-grid">
     <div>
       <p class="badge">100% Naturel</p>
-      <h1>Produits bio inspirés du terroir marocain</h1>
-      <p class="subtitle">Huiles naturelles, miels traditionnels et soins bio dans une boutique moderne.</p>
+      <h1>Produits bio inspirés du terroir du Maghreb</h1>
+      <p class="subtitle">
+        Huiles naturelles, miels traditionnels et soins bio du Maroc,
+        d’Algérie et de Tunisie dans une boutique moderne.
+      </p>
       <a href="#products" class="btn">Voir les produits</a>
     </div>
+
     <div class="hero-card">
       <h3>Produit vedette</h3>
       <p>Huile de Figue</p>
@@ -46,30 +86,230 @@
   <div class="layout-shop">
     <div class="shop-left">
       <div class="product-grid">
-        <div class="product-card"><img src="assets/images/figue.svg" alt="Huile de Figue"><div class="product-content"><h3>Huile de Figue</h3><p>Produit naturel premium pour peau et cheveux.</p><div class="price">34 €</div><button class="btn" onclick="ajouterProduit('Huile de Figue', 34)">Ajouter au panier</button></div></div>
-        <div class="product-card"><img src="assets/images/argan.svg" alt="Huile d'Argan"><div class="product-content"><h3>Huile d'Argan</h3><p>Soin nourrissant naturel inspiré du Maroc.</p><div class="price">24.90 €</div><button class="btn" onclick='ajouterProduit("Huile d&apos;Argan", 24.90)'>Ajouter au panier</button></div></div>
-        <div class="product-card"><img src="assets/images/olive.svg" alt="Huile d'Olive"><div class="product-content"><h3>Huile d'Olive</h3><p>Huile extra vierge de qualité.</p><div class="price">19 €</div><button class="btn" onclick='ajouterProduit("Huile d&apos;Olive", 19)'>Ajouter au panier</button></div></div>
-        <div class="product-card"><img src="assets/images/origan.svg" alt="Miel d'Origan"><div class="product-content"><h3>Miel d'Origan</h3><p>Miel naturel pur et traditionnel.</p><div class="price">50 €</div><button class="btn" onclick='ajouterProduit("Miel d&apos;Origan", 50)'>Ajouter au panier</button></div></div>
-        <div class="product-card"><img src="assets/images/euphorbe.svg" alt="Miel d'Euphorbe"><div class="product-content"><h3>Miel d'Euphorbe</h3><p>Miel marocain de haute qualité.</p><div class="price">45 €</div><button class="btn" onclick='ajouterProduit("Miel d&apos;Euphorbe", 45)'>Ajouter au panier</button></div></div>
-        <div class="product-card"><img src="assets/images/eucalyptus.svg" alt="Miel d'Eucalyptus"><div class="product-content"><h3>Miel d'Eucalyptus</h3><p>Produit 100% bio et naturel.</p><div class="price">32 €</div><button class="btn" onclick='ajouterProduit("Miel d&apos;Eucalyptus", 32)'>Ajouter au panier</button></div></div>
-        <div class="product-card"><img src="assets/images/menthe.svg" alt="Huile Menthe Poivrée"><div class="product-content"><h3>Huile Menthe Poivrée</h3><p>Huile essentielle naturelle.</p><div class="price">6 €</div><button class="btn" onclick="ajouterProduit('Huile Menthe Poivrée', 6)">Ajouter au panier</button></div></div>
-        <div class="product-card"><img src="assets/images/fenugrec.svg" alt="Huile Fenugrec"><div class="product-content"><h3>Huile Fenugrec</h3><p>Huile naturelle pour cheveux.</p><div class="price">10 €</div><button class="btn" onclick="ajouterProduit('Huile Fenugrec', 10)">Ajouter au panier</button></div></div>
-        <div class="product-card"><img src="assets/images/amande.svg" alt="Huile Amande Douce"><div class="product-content"><h3>Huile Amande Douce</h3><p>Soigne et nourrit la peau.</p><div class="price">8 €</div><button class="btn" onclick="ajouterProduit('Huile Amande Douce', 8)">Ajouter au panier</button></div></div>
+
+        <div class="product-card" data-name="Huile de Figue" data-price="34">
+          <div class="product-image-wrap">
+            <img src="assets/images/figue.svg" alt="Huile de Figue">
+            <div class="product-actions">
+              <button onclick="ajouterProduit('Huile de Figue', 34)">🛒 Panier</button>
+              <button onclick="alert('Détails du produit: Huile de Figue')">👁 Voir</button>
+            </div>
+          </div>
+          <div class="product-content">
+            <h3>Huile de Figue</h3>
+            <p>Produit naturel premium pour peau et cheveux.</p>
+            <div class="price">34 €</div>
+          </div>
+        </div>
+
+        <div class="product-card" data-name="Huile d'Argan" data-price="24.90">
+          <div class="product-image-wrap">
+            <img src="assets/images/argan.svg" alt="Huile d'Argan">
+            <div class="product-actions">
+              <button onclick='ajouterProduit("Huile d&apos;Argan", 24.90)'>🛒 Panier</button>
+              <button onclick='alert("Détails du produit: Huile d&apos;Argan")'>👁 Voir</button>
+            </div>
+          </div>
+          <div class="product-content">
+            <h3>Huile d'Argan</h3>
+            <p>Soin nourrissant naturel inspiré du Maroc.</p>
+            <div class="price">24.90 €</div>
+          </div>
+        </div>
+
+        <div class="product-card" data-name="Huile d'Olive" data-price="19">
+          <div class="product-image-wrap">
+            <img src="assets/images/olive.svg" alt="Huile d'Olive">
+            <div class="product-actions">
+              <button onclick='ajouterProduit("Huile d&apos;Olive", 19)'>🛒 Panier</button>
+              <button onclick='alert("Détails du produit: Huile d&apos;Olive")'>👁 Voir</button>
+            </div>
+          </div>
+          <div class="product-content">
+            <h3>Huile d'Olive</h3>
+            <p>Huile extra vierge de qualité.</p>
+            <div class="price">19 €</div>
+          </div>
+        </div>
+
+        <div class="product-card" data-name="Miel d'Origan" data-price="50">
+          <div class="product-image-wrap">
+            <img src="assets/images/origan.svg" alt="Miel d'Origan">
+            <div class="product-actions">
+              <button onclick='ajouterProduit("Miel d&apos;Origan", 50)'>🛒 Panier</button>
+              <button onclick='alert("Détails du produit: Miel d&apos;Origan")'>👁 Voir</button>
+            </div>
+          </div>
+          <div class="product-content">
+            <h3>Miel d'Origan</h3>
+            <p>Miel naturel pur et traditionnel.</p>
+            <div class="price">50 €</div>
+          </div>
+        </div>
+
+        <div class="product-card" data-name="Miel d'Euphorbe" data-price="45">
+          <div class="product-image-wrap">
+            <img src="assets/images/euphorbe.svg" alt="Miel d'Euphorbe">
+            <div class="product-actions">
+              <button onclick='ajouterProduit("Miel d&apos;Euphorbe", 45)'>🛒 Panier</button>
+              <button onclick='alert("Détails du produit: Miel d&apos;Euphorbe")'>👁 Voir</button>
+            </div>
+          </div>
+          <div class="product-content">
+            <h3>Miel d'Euphorbe</h3>
+            <p>Miel marocain de haute qualité.</p>
+            <div class="price">45 €</div>
+          </div>
+        </div>
+
+        <div class="product-card" data-name="Miel d'Eucalyptus" data-price="32">
+          <div class="product-image-wrap">
+            <img src="assets/images/eucalyptus.svg" alt="Miel d'Eucalyptus">
+            <div class="product-actions">
+              <button onclick='ajouterProduit("Miel d&apos;Eucalyptus", 32)'>🛒 Panier</button>
+              <button onclick='alert("Détails du produit: Miel d&apos;Eucalyptus")'>👁 Voir</button>
+            </div>
+          </div>
+          <div class="product-content">
+            <h3>Miel d'Eucalyptus</h3>
+            <p>Produit 100% bio et naturel.</p>
+            <div class="price">32 €</div>
+          </div>
+        </div>
+
+        <div class="product-card" data-name="Huile Menthe Poivrée" data-price="6">
+          <div class="product-image-wrap">
+            <img src="assets/images/menthe.svg" alt="Huile Menthe Poivrée">
+            <div class="product-actions">
+              <button onclick="ajouterProduit('Huile Menthe Poivrée', 6)">🛒 Panier</button>
+              <button onclick="alert('Détails du produit: Huile Menthe Poivrée')">👁 Voir</button>
+            </div>
+          </div>
+          <div class="product-content">
+            <h3>Huile Menthe Poivrée</h3>
+            <p>Huile essentielle naturelle.</p>
+            <div class="price">6 €</div>
+          </div>
+        </div>
+
+        <div class="product-card" data-name="Huile Fenugrec" data-price="10">
+          <div class="product-image-wrap">
+            <img src="assets/images/fenugrec.svg" alt="Huile Fenugrec">
+            <div class="product-actions">
+              <button onclick="ajouterProduit('Huile Fenugrec', 10)">🛒 Panier</button>
+              <button onclick="alert('Détails du produit: Huile Fenugrec')">👁 Voir</button>
+            </div>
+          </div>
+          <div class="product-content">
+            <h3>Huile Fenugrec</h3>
+            <p>Huile naturelle pour cheveux.</p>
+            <div class="price">10 €</div>
+          </div>
+        </div>
+
+        <div class="product-card" data-name="Huile Amande Douce" data-price="8">
+          <div class="product-image-wrap">
+            <img src="assets/images/amande.svg" alt="Huile Amande Douce">
+            <div class="product-actions">
+              <button onclick="ajouterProduit('Huile Amande Douce', 8)">🛒 Panier</button>
+              <button onclick="alert('Détails du produit: Huile Amande Douce')">👁 Voir</button>
+            </div>
+          </div>
+          <div class="product-content">
+            <h3>Huile Amande Douce</h3>
+            <p>Soigne et nourrit la peau.</p>
+            <div class="price">8 €</div>
+          </div>
+        </div>
+
       </div>
     </div>
 
-    <aside class="panier-box" id="panier">
-      <h3>🛒 Panier</h3>
-      <p class="panier-count">Produits: <span id="panier-count">0</span></p>
-      <div id="panier-vide" class="panier-vide">Aucun produit dans le panier.</div>
-      <div id="panier-list"></div>
-      <div class="panier-total">Total: <span id="panier-total">0.00</span> €</div>
-      <button class="btn btn-clear" onclick="viderPanier()">Vider le panier</button>
+    <aside class="side-box">
+      <div class="search-box-small">
+        <h3>Rechercher un produit</h3>
+        <div class="search-mini">
+          <input id="search-product" type="text" placeholder="Mot-clé..." onkeyup="filterProducts()">
+          <button onclick="filterProducts()">🔍</button>
+        </div>
+      </div>
+
+      <div class="price-filter-box">
+        <h3>Gamme de prix</h3>
+
+        <div class="price-inputs">
+          <input id="min-price" type="number" placeholder="Min (€)" oninput="filterProducts()">
+          <input id="max-price" type="number" placeholder="Max (€)" oninput="filterProducts()">
+        </div>
+
+        <button class="btn filter-btn" onclick="filterProducts()">Filtrer</button>
+      </div>
+
+      <div class="category-box">
+        <h3>Catégories</h3>
+        <ul>
+          <li>🌿 Huiles végétales</li>
+          <li>🍯 Miel naturel</li>
+          <li>🌸 Parfums bio</li>
+          <li>🧴 Cosmétiques naturels</li>
+          <li>🍎 Vinaigre & Cidre</li>
+        </ul>
+      </div>
+
+      <div class="panier-box" id="panier">
+        <h3>🛒 Panier</h3>
+        <p class="panier-count">Produits: <span id="panier-count">0</span></p>
+        <div id="panier-vide" class="panier-vide">Aucun produit dans le panier.</div>
+        <div id="panier-list"></div>
+        <div class="panier-total">Total: <span id="panier-total">0.00</span> €</div>
+        <button class="btn btn-clear" onclick="viderPanier()">Vider le panier</button>
+      </div>
     </aside>
   </div>
 </section>
 
-<footer class="footer"><div class="container"><h3>BioMaroc</h3><p>Boutique bio avec panier, login et dashboard admin.</p></div></footer>
+<section class="blog-section container" id="blog">
+  <div class="blog-card">
+    <div class="blog-image">🌿</div>
+    <div class="blog-content">
+      <p class="mini">15/03/2025 · Maghreb Bio Market</p>
+      <h2>Les bienfaits extraordinaires de l'huile de figue de barbarie</h2>
+      <p>
+        Découvrez pourquoi cette huile précieuse est considérée comme l’or liquide
+        de la cosmétique naturelle.
+      </p>
+      <a href="#products" class="btn">Lire la suite →</a>
+    </div>
+  </div>
+</section>
+
+<section class="contact-section container" id="contact">
+  <div class="section-head">
+    <p class="mini">Contact</p>
+    <h2>Contactez-nous</h2>
+  </div>
+
+  <div class="contact-box">
+    <label>Nom complet</label>
+    <input type="text" id="contact-name" placeholder="Votre nom">
+
+    <label>Email</label>
+    <input type="email" id="contact-email" placeholder="Votre email">
+
+    <label>Message</label>
+    <textarea id="contact-message" placeholder="Votre message"></textarea>
+
+    <button class="btn" onclick="sendContactMessage()">Envoyer</button>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container">
+    <h3>Maghreb Bio Market</h3>
+    <p>Boutique bio avec produits naturels du Maroc, Algérie et Tunisie.</p>
+  </div>
+</footer>
+
 <script src="assets/app.js"></script>
 </body>
 </html>

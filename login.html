@@ -6,6 +6,7 @@
   <title>BioMaroc - Login</title>
   <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
 
 <section class="login-page">
@@ -17,9 +18,12 @@
     <input type="text" id="username" placeholder="admin">
 
     <label>Mot de passe</label>
-    <input type="password" id="password" placeholder="Mot de passe">
 
-    <button type="button" class="btn" onclick="togglePassword()">Afficher / Masquer</button>
+    <div class="password-wrapper">
+      <input type="password" id="password" placeholder="Mot de passe">
+      <button type="button" class="eye-btn" onclick="togglePassword()">👁️</button>
+    </div>
+
     <button class="btn login-btn" onclick="loginAdmin()">Se connecter</button>
 
     <hr>

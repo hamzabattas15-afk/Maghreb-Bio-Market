@@ -7,56 +7,136 @@
   <link rel="stylesheet" href="style.css">
 </head>
 
-<body onload="requireAdmin(); renderDashboardProducts();">
+<body onload="requireAdmin(); renderDashboardProducts(); renderContactMessages();">
 
-<header class="topbar">
-  <div class="container nav">
-    <div class="logo">BioMaroc Dashboard</div>
-    <nav>
-      <a href="index.html">Voir le site</a>
-      <a href="login.html" onclick="logoutAdmin()">Déconnexion</a>
-    </nav>
-  </div>
-</header>
+<div class="admin-layout">
 
-<section class="dashboard container">
-  <div class="section-head">
-    <p class="mini">Administration</p>
-    <h2>Tableau de bord</h2>
-  </div>
+  <aside class="admin-sidebar">
+    <h2>BioMaroc</h2>
+    <p>Admin Panel</p>
 
-  <div class="dashboard-grid">
+    <a href="#overview">📊 Vue d'ensemble</a>
+    <a href="#produits">🛒 Produits</a>
+    <a href="#messages">✉️ Messages</a>
+    <a href="#users">👤 Utilisateurs</a>
+    <a href="#settings">⚙️ Paramètres</a>
 
-    <div class="dashboard-card">
-      <h3>Insertion de nouveaux produits</h3>
-      <p class="dashboard-note">
-        Cette partie ajoute les produits via le dashboard dans le navigateur.
-      </p>
+    <button onclick="logoutAdmin(); window.location.href='login.html';">
+      Déconnexion
+    </button>
+  </aside>
 
-      <label>Nom du produit</label>
-      <input id="new-name" type="text" placeholder="Ex: Savon noir">
+  <main class="admin-main">
 
-      <label>Description</label>
-      <textarea id="new-desc" placeholder="Description du produit"></textarea>
+    <div class="admin-top">
+      <div>
+        <h1>Espace Administration</h1>
+        <p>Gestion centrale des produits, messages et statistiques.</p>
+      </div>
 
-      <label>Prix</label>
-      <input id="new-price" type="number" placeholder="Ex: 15">
-
-      <label>Image</label>
-      <input id="new-image" type="text" placeholder="assets/images/figue.svg">
-
-      <button class="btn dashboard-btn" onclick="addDashboardProduct()">
-        Ajouter produit
-      </button>
+      <a class="btn" href="index.html">Voir le site</a>
     </div>
 
-    <div class="dashboard-card">
-      <h3>Produits ajoutés via Dashboard</h3>
-      <div id="dashboard-products"></div>
-    </div>
+    <section id="overview" class="stats-grid">
+      <div class="stat-card">
+        <h3>Produits</h3>
+        <p id="stat-products">9</p>
+      </div>
 
-  </div>
+      <div class="stat-card">
+        <h3>Messages</h3>
+        <p>0</p>
+      </div>
+
+      <div class="stat-card">
+        <h3>Commandes</h3>
+        <p>0</p>
+      </div>
+
+      <div class="stat-card">
+        <h3>Admins</h3>
+        <p>1</p>
+      </div>
+    </section>
+
+    <section class="admin-section">
+      <h2>Statistiques générales</h2>
+
+      <div class="chart-box">
+        <div class="fake-chart">
+          <span style="height:40%"></span>
+          <span style="height:65%"></span>
+          <span style="height:35%"></span>
+          <span style="height:80%"></span>
+          <span style="height:55%"></span>
+        </div>
+      </div>
+    </section>
+
+    <section id="produits" class="admin-section">
+      <h2>Gestion des produits</h2>
+
+      <div class="dashboard-grid">
+
+        <div class="dashboard-card">
+          <h3>Ajouter un produit</h3>
+
+          <label>Nom du produit</label>
+          <input id="new-name" type="text" placeholder="Ex: Savon noir">
+
+          <label>Description</label>
+          <textarea id="new-desc" placeholder="Description du produit"></textarea>
+
+          <label>Prix</label>
+          <input id="new-price" type="number" placeholder="Ex: 15">
+
+          <label>Image</label>
+          <input id="new-image" type="text" placeholder="assets/images/figue.svg">
+
+          <button class="btn dashboard-btn" onclick="addDashboardProduct()">
+            Ajouter produit
+          </button>
+        </div>
+
+        <div class="dashboard-card">
+          <h3>Produits ajoutés</h3>
+          <div id="dashboard-products"></div>
+        </div>
+
+      </div>
+    </section>
+
+    <section id="messages" class="admin-section">
+  <h2>Messages de contact</h2>
+  <div id="admin-messages" class="message-admin-box"></div>
 </section>
+
+    <section id="users" class="admin-section">
+      <h2>Utilisateurs</h2>
+
+      <div class="admin-table">
+        <div class="admin-row admin-head">
+          <span>Nom</span>
+          <span>Rôle</span>
+          <span>Statut</span>
+        </div>
+
+        <div class="admin-row">
+          <span>admin</span>
+          <span>Administrateur</span>
+          <span>Actif</span>
+        </div>
+      </div>
+    </section>
+
+    <section id="settings" class="admin-section">
+      <h2>Paramètres</h2>
+      <p class="settings-text">Ici on pourra ajouter les paramètres du site plus tard.</p>
+    </section>
+
+  </main>
+
+</div>
 
 <script src="assets/app.js"></script>
 
